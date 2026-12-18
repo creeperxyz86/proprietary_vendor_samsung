@@ -16,5 +16,5 @@
 
 PRODUCT_COPY_FILES += \
     vendor/samsung/o7prolte/proprietary/lib/hw/sensors.msm8916.so:system/lib/hw/sensors.vendor.msm8916.so \
-    vendor/samsung/o7prolte/proprietary/lib/libsec-ril-dsds.so:system/lib/libsec-ril-dsds.so \
-    vendor/samsung/o7prolte/proprietary/lib/libsec-ril.so:system/lib/libsec-ril.so
+    vendor/samsung/o7prolte/proprietary/lib/libsec-ril-dsds.so:system/vendor/lib/libsec-ril-dsds.so \
+    vendor/samsung/o7prolte/proprietary/lib/libsec-ril.so:system/vendor/lib/libsec-ril.so
